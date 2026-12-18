@@ -12,7 +12,7 @@
  * alone on purpose: caching them would duplicate data the page already stores
  * and could serve stale levels.
  */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'gd-shell-' + VERSION;
 const SCOPE = new URL('./', self.location.href).href;
 const INDEX = new URL('index.html', SCOPE).href;
